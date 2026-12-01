@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+spec:
+  system: lrmops
+  type: service
+  lifecycle: production
+  owner: bcgov
+metadata:
+  name: lrmops-backend
+  description: NR LRMOPS Backend API
+  title: LRMOPS Backend
+  tags:
+    - backend
+    - api
+  annotations:
+    license: Apache-2.0
+    github.com/project-slug: bcgov/nr-lrmops-api
